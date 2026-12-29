@@ -1,6 +1,6 @@
 # weerden.io
 
-The weerden.io website — a dependency-free static HTML/CSS/JS site served by a zero-dependency Node.js server.
+The weerden.io website. A dependency-free static HTML/CSS/JS site served by a zero-dependency Node.js server.
 
 [![test](https://github.com/jimenezweerden/weerden-io/workflows/test/badge.svg)](https://github.com/jimenezweerden/weerden-io/actions)
 
