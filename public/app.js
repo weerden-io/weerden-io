@@ -54,8 +54,7 @@
       title: 'Growth keeper',
       techStack: ['Angular 4', 'MongoDB', 'Express', 'NodeJS', 'TypeScript'],
       description:
-        'Growth keeper was a side project I did in the winter of 2017 when the "crypto" market bullrun was at its peak. It\'s goal was to track and give scores to tokens that moved up in the coinmarketcap ranking. Though it\'s not fully operational anymore, it\'s still a project I very much enjoyed doing. 😄',
-      url: 'https://growth-keeper.herokuapp.com/'
+        'Growth keeper was a side project I did in the winter of 2017 when the "crypto" market bullrun was at its peak. It\'s goal was to track and give scores to tokens that moved up in the coinmarketcap ranking. Though it\'s not fully operational anymore, it\'s still a project I very much enjoyed doing. 😄'
     },
     tippiq: {
       name: 'tippiq',
