@@ -1,21 +1,25 @@
 # weerden.io
 
-The weerden.io website. A dependency-free static HTML/CSS/JS site served by a zero-dependency Node.js server.
+The weerden.io website — a pure static HTML/CSS/JS site with zero dependencies, hosted on GitHub Pages.
 
-[![test](https://github.com/jimenezweerden/weerden-io/workflows/test/badge.svg)](https://github.com/jimenezweerden/weerden-io/actions)
+[![Deploy to GitHub Pages](https://github.com/weerden-io/weerden-io/actions/workflows/pages.yml/badge.svg)](https://github.com/weerden-io/weerden-io/actions/workflows/pages.yml)
 
-## Requirements
+## Local preview
 
-- Node.js >= 22.0.0 (no install or build step required)
+No install or build step is required. Open `public/index.html` or run any local static server, e.g.:
 
-## Development
+```sh
+python3 -m http.server 4300 --directory public
+```
 
-- `npm run start-dev` runs the static server on port 4300 with automatic reload
-- `npm start` (or `node server/index.mjs`) serves `./public` on `PORT` (defaults to 4300)
-- `npm test` runs the built-in `node:test` verification suite
+## Verification
+
+```sh
+node --test test/site.test.mjs
+```
 
 ## Structure
 
-- `./public` — static HTML, CSS, vanilla JS, and image assets (can also be deployed directly to any static host)
-- `./server/index.mjs` — zero-dependency Node.js HTTP server with security headers, compression, rate limiting, and HTTPS enforcement in production
-- `./test/server.test.mjs` — server, security, and content tests using Node's built-in test runner
+- `./public` — static HTML, CSS, vanilla JS, images, and `CNAME` (`weerden.io`)
+- `./.github/workflows/pages.yml` — verifies and deploys `./public` to GitHub Pages on pushes to `master`
+- `./test/site.test.mjs` — zero-dependency static site verification tests
