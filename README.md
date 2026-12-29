@@ -1,24 +1,21 @@
 # weerden.io
 
-The weerden.io website!
+The weerden.io website — a dependency-free static HTML/CSS/JS site served by a zero-dependency Node.js server.
 
-[![build status frontend](https://github.com/jimenezweerden/weerden-io/workflows/lint-and-test-frontend/badge.svg)](https://github.com/jimenezweerden/weerden-io/actions)
+[![test](https://github.com/jimenezweerden/weerden-io/workflows/test/badge.svg)](https://github.com/jimenezweerden/weerden-io/actions)
+
 ## Requirements
 
-- Node.js ^22.22.3 or ^24.15.0
-- yarn 1.x
+- Node.js >= 22.0.0 (zero npm packages required)
 
 ## Development
 
-- `yarn server-init` installs the backend dependencies and builds the frontend
-- `yarn start-dev` runs the frontend (port 4200) and backend (port 4300) in watch mode
-- `yarn start` serves the production frontend build through the backend on port 4300
+- `npm run start-dev` runs the static server on port 4300 with automatic reload
+- `npm start` serves `./public` on `PORT` (defaults to 4300)
+- `npm test` runs the built-in `node:test` verification suite
 
-## Frontend
+## Structure
 
-The Angular app lives in `./frontend`. See `frontend/README.md` for the available scripts.
-
-## Backend
-
-The Express server lives in `./server`. It serves the frontend production build and exposes
-the `/api/rss` endpoint. Run `yarn typecheck` to type-check the server code.
+- `./public` — static HTML, CSS, vanilla JS, and image assets (can also be deployed directly to any static host)
+- `./server/index.mjs` — zero-dependency Node.js HTTP server with security headers, compression, rate limiting, and HTTPS enforcement in production
+- `./test/server.test.mjs` — server, security, and content tests using Node's built-in test runner

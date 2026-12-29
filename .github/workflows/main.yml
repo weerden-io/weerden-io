@@ -1,11 +1,18 @@
-on: push
-name: lint-and-test-frontend
+on:
+  push:
+  pull_request:
+
+name: test
+
+permissions:
+  contents: read
+
 jobs:
-  install:
+  test:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        node-version: [24.x]
+        node-version: [22.x, 24.x]
 
     steps:
       - uses: actions/checkout@v7
@@ -13,14 +20,7 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node-version }}
-          cache: yarn
-          cache-dependency-path: frontend/yarn.lock
 
-      # NOTE: prod. builds and deployments are done via Render
-      - name: install lint and test
-        run: |
-          cd ./frontend
-          yarn --frozen-lockfile
-          yarn lint
-          yarn test --watch=false
-          yarn e2e-ci
+      # NOTE: prod. deployments are done via Render
+      - name: Run tests
+        run: npm test

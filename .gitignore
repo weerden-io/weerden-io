@@ -1,28 +1,6 @@
-# See http://help.github.com/ignore-files/ for more about ignoring files.
-
-# compiled output
-frontend/dist
-frontend/tmp
-frontend/out-tsc
-frontend/coverage
-frontend/.angular
-# Only exists if Bazel was run
-frontend/bazel-out
-
-# dependencies
-frontend/node_modules
-/node_modules
-
-# profiling files
-chrome-profiler-events*.json
-speed-measure-plugin*.json
-
 # Environment variables
 .env*
 !.env*.example
-
-# Deno plugins
-.deno_plugins
 
 # IDEs and editors
 /.idea
@@ -40,16 +18,6 @@ speed-measure-plugin*.json
 !.vscode/launch.json
 !.vscode/extensions.json
 .history/*
-
-# misc
-/.sass-cache
-/connect.lock
-/coverage
-/libpeerconnection.log
-npm-debug.log
-yarn-error.log
-testem.log
-/typings
 
 # System Files
 .DS_Store
