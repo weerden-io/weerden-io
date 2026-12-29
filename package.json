@@ -10,7 +10,6 @@
   "scripts": {
     "start": "node server/index.mjs",
     "start-dev": "node --watch server/index.mjs",
-    "server-init": "echo 'No dependencies to install or build.'",
     "test": "node --test test/*.test.mjs"
   },
   "repository": {

@@ -6,12 +6,12 @@ The weerden.io website — a dependency-free static HTML/CSS/JS site served by a
 
 ## Requirements
 
-- Node.js >= 22.0.0 (zero npm packages required)
+- Node.js >= 22.0.0 (no install or build step required)
 
 ## Development
 
 - `npm run start-dev` runs the static server on port 4300 with automatic reload
-- `npm start` serves `./public` on `PORT` (defaults to 4300)
+- `npm start` (or `node server/index.mjs`) serves `./public` on `PORT` (defaults to 4300)
 - `npm test` runs the built-in `node:test` verification suite
 
 ## Structure
